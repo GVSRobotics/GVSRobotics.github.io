@@ -126,8 +126,10 @@ footer a:hover{color:var(--ink)}
 }
 
 /* About page */
-.hero.solo{grid-template-columns:minmax(0,760px);padding:64px 0 56px}
-.hero.solo h1{margin-bottom:22px}
+main > .section:first-child{border-top:0}
+.lab-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:32px;max-width:720px}
+.lab-photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;filter:saturate(.85)}
+@media(max-width:600px){.lab-photos{grid-template-columns:1fr 1fr}}
 .more{display:flex;gap:22px;flex-wrap:wrap}
 .prose{display:flex;flex-direction:column;gap:14px;max-width:720px;color:#333c48}
 .section .prose + .hero-links{margin-top:26px}

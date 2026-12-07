@@ -1,59 +1,34 @@
-/* Shared look for the GVS Robotics contact-library sites (iDCOL family):
-   dark by default, light via system preference or the MODE toggle. */
+/* Shared look for the GVS Robotics contact-library pages (COAL, DCOL++).
+   Same light palette and type as the landing page (assets/styles.css). */
 :root {
-  --ink: #10151a;
-  --surface: #171e24;
-  --surface-raised: #1c242b;
-  --paper: #edf1ef;
+  --ink: #10151a;                 /* only for dark overlays */
   --surface-light: #ffffff;
-  --surface-light-raised: #f5f7f5;
-  --graphite-soft: #8a969c;
-  --hair: #2a333a;
-  --hair-light: #d7ddda;
-  --text: #e7ebe9;
-  --text-dim: #a7b1ae;
-  --text-light: #141a19;
-  --text-light-dim: #4c5754;
-  --contact: #d9662b;   /* warm accent: contact, CTAs, the body you move */
-  --field: #3e9c97;     /* cool accent: labels, the fixed body */
+  --graphite-soft: #9aa1a9;
+  --contact: #d9662b;   /* warm accent: the body you move */
+  --field: #3e9c97;     /* cool accent: the fixed body */
+  --link: #2b59ff;
 
-  --bg: var(--ink);
-  --bg-raised: var(--surface);
-  --bg-raised-2: var(--surface-raised);
-  --fg: var(--text);
-  --fg-dim: var(--text-dim);
-  --border: var(--hair);
-  --good: #4fb286;
-  --warn: #e0a83a;
-  --bad: #e5604a;
-  --pred: #a58cf0;
-  --grid: #ffffff0d;
+  --bg: #ffffff;
+  --bg-raised: #fafaf9;
+  --bg-raised-2: #f6f6f4;
+  --fg: #16181d;
+  --fg-dim: #626a75;
+  --border: #e6e6e2;
+  --good: #1f8a5c;
+  --warn: #a87400;
+  --bad: #c73a28;
+  --pred: #6a4bd8;
+  --grid: #16181d10;
+  --radius: 10px;
 
-  --font-display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, "Noto Serif", serif;
-  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --font-mono: ui-monospace, "Cascadia Code", "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", monospace;
-}
-@media (prefers-color-scheme: light) {
-  :root {
-    --bg: var(--paper); --bg-raised: var(--surface-light); --bg-raised-2: var(--surface-light-raised);
-    --fg: var(--text-light); --fg-dim: var(--text-light-dim); --border: var(--hair-light);
-    --good: #1f8a5c; --warn: #a87400; --bad: #c73a28; --pred: #6a4bd8; --grid: #141a1912;
-  }
-}
-:root[data-theme="dark"] {
-  --bg: var(--ink); --bg-raised: var(--surface); --bg-raised-2: var(--surface-raised);
-  --fg: var(--text); --fg-dim: var(--text-dim); --border: var(--hair);
-  --good: #4fb286; --warn: #e0a83a; --bad: #e5604a; --pred: #a58cf0; --grid: #ffffff0d;
-}
-:root[data-theme="light"] {
-  --bg: var(--paper); --bg-raised: var(--surface-light); --bg-raised-2: var(--surface-light-raised);
-  --fg: var(--text-light); --fg-dim: var(--text-light-dim); --border: var(--hair-light);
-  --good: #1f8a5c; --warn: #a87400; --bad: #c73a28; --pred: #6a4bd8; --grid: #141a1912;
+  --font-display: "DM Sans", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Consolas, "Liberation Mono", monospace;
 }
 
 /* ---------- base ---------- */
 * { box-sizing: border-box; }
-html { color-scheme: dark light; scroll-behavior: smooth; }
+html { color-scheme: light; scroll-behavior: smooth; }
 body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
 img, svg, canvas { display: block; max-width: 100%; }
 a { color: var(--contact); text-decoration: none; }
@@ -220,3 +195,42 @@ footer a:hover { color: var(--contact); }
   .nav-links .opt { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } html { scroll-behavior: auto; } }
+
+/* ---------- landing-page tone ---------- */
+a { color: var(--link); }
+h1, h2, h3 { font-weight: 600; letter-spacing: -0.015em; }
+.nav { background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(10px); }
+.nav-row { min-height: 64px; padding-top: 0; padding-bottom: 0; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 17px; color: var(--fg); white-space: nowrap; }
+.brand:hover { text-decoration: none; }
+.brand img { height: 26px; width: auto; }
+.brand .here { color: var(--fg-dim); font-weight: 500; }
+.brand .here::before { content: "/"; margin: 0 8px 0 2px; color: var(--border); }
+.nav-links { font-size: 14px; gap: 26px; }
+.nav-links a { color: var(--fg-dim); white-space: nowrap; }
+.theme-toggle { display: none; }
+.crumb { font-family: var(--font-body); font-size: 14px; font-weight: 600; }
+.eyebrow, .card-badge { font-family: var(--font-body); font-weight: 600; font-size: 12px; letter-spacing: 0.1em; color: var(--fg-dim); }
+.hero h1 { font-size: clamp(30px, 4vw, 44px); line-height: 1.12; }
+.hero-intro { max-width: 1120px; }
+.hero-intro > * { max-width: 760px; }
+.section-head h2 { font-size: 26px; }
+.stat-value, .big, .punchline, .family .fam-name { font-weight: 600; letter-spacing: -0.015em; }
+.btn { border-radius: 999px; border: 1px solid var(--fg); background: var(--fg); color: #fff; font-weight: 600; font-size: 14px; padding: 10px 18px; }
+.btn:hover { background: var(--link); border-color: var(--link); color: #fff; }
+.btn.quiet { background: none; border-color: var(--border); color: var(--fg); }
+.btn.quiet:hover { background: none; border-color: var(--fg); color: var(--fg); }
+.hair-grid, .family { gap: 16px; background: none; border: 0; }
+.hair-grid > *, .family a { border: 1px solid var(--border); border-radius: var(--radius); }
+.family a:hover { border-color: var(--fg); background: var(--bg); }
+.family a.here { background: var(--bg-raised-2); }
+.demo-card, .code-panel, .playground, .tries { border-radius: var(--radius); overflow: hidden; }
+.demo-canvas-wrap { border-radius: 8px; overflow: hidden; }
+.chips li { border-radius: 999px; padding: 5px 14px; }
+.field select { border-radius: 8px; }
+.copy-btn { border-radius: 6px; }
+footer { font-family: var(--font-body); font-size: 14px; border-top: 1px solid var(--border); padding: 28px 28px 40px; }
+footer a { color: var(--fg-dim); }
+footer a:hover { color: var(--fg); text-decoration: none; }
+.playground-cover.has-image .btn:not(.quiet) { background: #fff; border-color: #fff; color: var(--fg); }
+@media (max-width: 640px) { .brand .here { display: none; } .nav-links { gap: 14px; font-size: 13px; } }
