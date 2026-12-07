@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="About GVS Robotics, the robotics lab led by Federico Renda at Khalifa University, Abu Dhabi.">
+  <title>About | GVS Robotics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script defer src="assets/site.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="./" aria-label="GVS Robotics home">
+        <img class="brand-logo" src="assets/logo-icon.png" alt="GVS Robotics logo">
+        <span>GVS Robotics</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="about.html" aria-current="page">About</a>
+        <a href="./#projects">Projects</a>
+        <a href="./#people">People</a>
+        <a href="https://github.com/GVSRobotics">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero solo">
+      <div>
+        <h1>A robotics lab at Khalifa University, Abu Dhabi, led by Federico Renda.</h1>
+        <p class="hero-lede">We study soft, continuum, and hybrid robots through geometric mechanics, and we release our models and simulators as open-source software.</p>
+        <div class="hero-links">
+          <a href="#research">Research</a>
+          <a href="#join">Join us</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="lab">
+      <h2>The lab</h2>
+      <div class="prose">
+        <p>GVS Robotics is part of the Department of Mechanical and Nuclear Engineering at Khalifa University. The lab is affiliated with the KU Center for Autonomous Robotic Systems and the Robotics and Intelligent Systems Institute.</p>
+        <p>The name comes from the Geometric Variable Strain (GVS) model, the group's framework for simulating soft, rigid, and hybrid robots in a single formulation. It is the basis of the lab's simulators, SoRoSim and SoRoSim++.</p>
+        <p>The lab's roots go back to work on octopus-inspired soft arms at the BioRobotics Institute of Scuola Superiore Sant'Anna in Pisa. Its early papers were among the first dynamic models of cable-driven soft robot arms. In Abu Dhabi, a long collaboration with Frédéric Boyer and Vincent Lebastard at IMT Atlantique led first to the discrete Cosserat approach and then to strain-parameterised models of continuum and soft robots. Today the group builds open-source tools for simulation, differentiable contact, and planning.</p>
+      </div>
+    </section>
+
+    <section class="section" id="pi">
+      <h2>Principal investigator</h2>
+      <div class="pi">
+        <div class="person">
+          <img src="assets/people/federico-renda.jpg" alt="Federico Renda" loading="lazy">
+          <strong>Dr. Federico Renda</strong>
+          <span>Associate Professor<br>Mechanical &amp; Nuclear Engineering<br>Khalifa University</span>
+          <div class="links">
+            <a href="https://www.ku.ac.ae/college-people/federico-renda" target="_blank" rel="noopener">KU profile</a>
+            <a href="https://scholar.google.com/citations?user=umadBEIAAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar</a>
+          </div>
+        </div>
+        <div class="prose">
+          <p>Before joining Khalifa University, Federico Renda was a postdoctoral fellow at the BioRobotics Institute of Scuola Superiore Sant'Anna, where he received his PhD in Robotics in 2014. He earned his BSc (2007) and MSc (2009) in Biomedical Engineering from the University of Pisa.</p>
+          <p>He has been a visiting professor at the National University of Singapore (NUS) and at INRIA Lille. He has served as an Associate Editor and Program Committee member for major robotics journals and conferences, including the International Journal of Robotics Research (IJRR) and the IEEE International Conference on Robotics and Automation (ICRA).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="research">
+      <h2>Research</h2>
+      <div class="prose">
+        <p>We study multibody dynamical systems, including the modelling and control of soft and underwater robots, using the principles of geometric mechanics. Applications include agile motion of highly deformable manipulators and underwater swarm robotics for persistent surveillance of large submerged structures.</p>
+      </div>
+
+      <h3 class="group">Focus areas</h3>
+      <ul class="tags">
+        <li>Soft robotics</li>
+        <li>Underwater robotics</li>
+        <li>Geometric mechanics</li>
+        <li>Multibody dynamics</li>
+        <li>Nonlinear dynamics</li>
+      </ul>
+
+      <h3 class="group">Selected publications</h3>
+      <ul class="pubs">
+        <li><strong>A 3D steady-state model of a tendon-driven continuum soft manipulator inspired by the octopus arm</strong><span>F. Renda, M. Cianchetti, M. Giorelli, A. Arienti, C. Laschi · Bioinspiration &amp; Biomimetics, 2012</span></li>
+        <li><strong>Dynamic model of a multibending soft robot arm driven by cables</strong><span>F. Renda, M. Giorelli, M. Calisti, M. Cianchetti, C. Laschi · IEEE Transactions on Robotics, 2014</span></li>
+        <li><strong>Discrete Cosserat approach for multisection soft manipulator dynamics</strong><span>F. Renda, F. Boyer, J. Dias, L. Seneviratne · IEEE Transactions on Robotics, 2018</span></li>
+        <li><strong>Dynamics of continuum and soft robots: a strain parameterization based approach</strong><span>F. Boyer, V. Lebastard, F. Candelier, F. Renda · IEEE Transactions on Robotics, 2020</span></li>
+        <li><strong>A concise guide to modelling the physics of embodied intelligence in soft robotics</strong><span>G. Mengaldo, F. Renda, S. L. Brunton, M. Bächer, M. Calisti, C. Duriez, et al. · Nature Reviews Physics, 2022</span></li>
+        <li><strong>Soft robots modeling: a structured overview</strong><span>C. Armanini, F. Boyer, A. T. Mathew, C. Duriez, F. Renda · IEEE Transactions on Robotics, 2023</span></li>
+      </ul>
+      <p class="more"><a href="https://scholar.google.com/citations?user=umadBEIAAAAJ&amp;hl=en" target="_blank" rel="noopener">All publications on Google Scholar ↗</a></p>
+    </section>
+
+    <section class="section" id="join">
+      <h2>Join us</h2>
+      <div class="prose">
+        <p>We are always interested in hearing from motivated PhD applicants, postdocs, and visiting researchers with a background in mechanics, robotics, applied mathematics, or scientific computing.</p>
+        <p>PhD applicants apply through Khalifa University's graduate programmes in mechanical engineering or robotics. Please contact us before you apply. Postdoc and visitor enquiries are welcome at any time. Send a CV, a short statement of your research interests, and links to relevant papers or code.</p>
+      </div>
+      <div class="hero-links">
+        <a href="mailto:gvsrobotics@gmail.com?subject=Joining%20GVS%20Robotics">gvsrobotics@gmail.com</a>
+        <a class="quiet" href="https://www.ku.ac.ae/college-people/federico-renda" target="_blank" rel="noopener">Federico Renda at KU ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>© <span id="year"></span> GVS Robotics</span>
+      <div class="footer-links"><a href="https://github.com/GVSRobotics">GitHub</a><a href="mailto:gvsrobotics@gmail.com">gvsrobotics@gmail.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>

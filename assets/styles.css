@@ -124,3 +124,22 @@ footer a:hover{color:var(--ink)}
   .brand{font-size:15px}
   .container{padding:0 20px}
 }
+
+/* About page */
+.hero.solo{grid-template-columns:minmax(0,760px)}
+.prose{display:flex;flex-direction:column;gap:14px;max-width:720px;color:#333c48}
+.section .prose + .hero-links{margin-top:26px}
+.section .prose + h3.group{margin-top:40px}
+.pi{display:grid;grid-template-columns:200px minmax(0,1fr);gap:40px;align-items:start}
+.tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tags li{font-size:14px;border:1px solid var(--line);border-radius:999px;padding:5px 14px}
+.pubs{list-style:none;margin:0;padding:0;max-width:820px}
+.pubs li{padding:14px 0;border-top:1px solid var(--line)}
+.pubs li:first-child{border-top:0;padding-top:0}
+.pubs strong{display:block;font-weight:600;font-size:15.5px}
+.pubs span{display:block;font-size:13.5px;color:var(--muted);margin-top:2px}
+.more{margin-top:20px;font-size:14px;font-weight:600}
+.more a{border-bottom:1px solid var(--line)}
+.more a:hover{border-color:var(--ink)}
+nav a[aria-current="page"]{color:var(--ink)}
+@media(max-width:600px){.pi{grid-template-columns:1fr;gap:20px}}
