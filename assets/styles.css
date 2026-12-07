@@ -140,6 +140,8 @@ main > .section:first-child{border-top:0}
 .pubs li{padding:14px 0;border-top:1px solid var(--line)}
 .pubs li:first-child{border-top:0;padding-top:0}
 .pubs strong{display:block;font-weight:600;font-size:15.5px}
+.pubs strong a{border-bottom:1px solid transparent}
+.pubs strong a:hover{border-color:var(--ink)}
 .pubs span{display:block;font-size:13.5px;color:var(--muted);margin-top:2px}
 .more{margin-top:20px;font-size:14px;font-weight:600}
 .more a{border-bottom:1px solid var(--line)}
